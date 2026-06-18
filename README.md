@@ -1,2 +1,6 @@
 # anonymous-questions-sender-tool
-Two scripts that automatize sending anonymous messages through the platforms ngl.link and aqa.link
+scripts que automatizan mandar mensajes anonimos mediante ngl o aqa
+
+modules usados: time, uuid, requests
+
+para que funcionen los scripts teneis q cambair las variables ok
